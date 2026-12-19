@@ -1,0 +1,41 @@
+# Internal planning/research docs & agent instruction files (excluded from production repo)
+/docs/
+web-laravel/AGENTS.md
+web-laravel/CLAUDE.md
+web-laravel/README.md
+web-laravel/resources/views/welcome.blade.php
+
+# Environment files & secrets
+.env
+**/.env
+!**/.env.example
+
+# Python / FastAPI artifacts
+ai-service/.venv/
+ai-service/**/__pycache__/
+ai-service/**/*.py[cod]
+ai-service/.pytest_cache/
+ai-service/artifacts/*.joblib
+ai-service/artifacts/metrics.json
+!ai-service/artifacts/.gitkeep
+
+# Laravel / Node dependencies & build outputs
+web-laravel/vendor/
+web-laravel/node_modules/
+web-laravel/public/build/
+web-laravel/public/hot
+web-laravel/storage/*.key
+web-laravel/storage/logs/*.log
+web-laravel/storage/framework/cache/data/*
+web-laravel/storage/framework/sessions/*
+web-laravel/storage/framework/testing/*
+web-laravel/storage/framework/views/*.php
+web-laravel/bootstrap/cache/*.php
+web-laravel/database/*.sqlite
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

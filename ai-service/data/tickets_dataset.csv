@@ -1,0 +1,241 @@
+subject,message,category,label
+Saldo terpotong dua kali saat checkout,Saya sudah bayar lewat transfer VA tetapi status pesanan masih belum dibayar dan saldo berkurang dua kali.,billing,1
+Pembayaran gagal tetapi dana sudah terdebet,Transaksi kartu kredit ditolak oleh sistem namun limit sudah terpotong dan belum kembali sampai hari ini.,billing,1
+Refund belum masuk ke rekening selama seminggu,Pesanan sudah dibatalkan tujuh hari lalu tapi pengembalian dana tidak kunjung diterima sangat mengecewakan.,billing,1
+Tagihan ganda muncul di mutasi bank,Saya hanya membeli satu paket langganan tetapi tertagih dua kali berturut turut tanpa konfirmasi.,billing,1
+Nominal invoice tidak sesuai harga promo,Kode voucher sudah aktif namun total tagihan tetap penuh dan selisih pembayaran tidak dikembalikan.,billing,1
+Gagal bayar QRIS namun saldo dompet berkurang,Scan QRIS selalu error timeout tetapi saldo e-wallet langsung terpotong dan pesanan dibatalkan otomatis.,billing,1
+Penarikan dana ke rekening bank selalu ditolak,Sudah tiga kali mengajukan pencairan saldo tetapi terus gagal tanpa alasan yang jelas.,billing,1
+Biaya admin tidak transparan dan terlalu mahal,Tiba tiba ada potongan biaya tersembunyi pada tagihan bulanan tanpa pemberitahuan sebelumnya.,billing,1
+Status pembayaran pending terus berjam jam,Bukti transfer sudah diunggah sejak pagi namun status transaksi tidak berubah dan pesanan terancam batal.,billing,1
+Voucher cashback tidak cair setelah transaksi selesai,Promo menjanjikan cashback langsung tetapi sampai pesanan selesai saldo bonus tetap nol sangat kecewa.,billing,1
+Auto debet tetap berjalan padahal sudah berhenti langganan,Saya sudah membatalkan langganan bulan lalu tetapi kartu masih terpotong otomatis bulan ini.,billing,1
+Faktur pajak tidak bisa diunduh dan datanya salah,Nominal PPN di faktur berbeda dengan yang dibayar serta tombol unduh selalu memunculkan error.,billing,1
+Pembayaran virtual account kedaluwarsa sebelum waktunya,Baru lima menit membuat pesanan nomor VA sudah tidak berlaku dan transaksi gagal diproses.,billing,1
+Saldo hilang mendadak dari dompet aplikasi,Kemarin saldo masih utuh namun pagi ini berkurang drastis tanpa ada riwayat transaksi yang saya buat.,billing,1
+Komplain pengembalian dana tidak ditanggapi CS,Sudah mengirim bukti mutasi berkali kali untuk refund tetapi tidak ada balasan sama sekali.,billing,1
+Transaksi gagal terus setiap kali memakai kartu debit,Setiap konfirmasi OTP selalu muncul pesan kesalahan server sehingga pembayaran tidak pernah berhasil.,billing,1
+Potongan cicilan tidak sesuai simulasi awal,Bunga cicilan yang ditagihkan jauh lebih tinggi daripada rincian awal saat checkout sangat merugikan.,billing,1
+Bukti transfer valid tapi pesanan dianggap belum bayar,Dana sudah masuk ke rekening tujuan namun sistem tetap membatalkan pesanan secara sepihak.,billing,1
+Gagal top up saldo padahal transfer bank berhasil,Uang sudah keluar dari m-banking tetapi saldo di akun aplikasi tidak bertambah sama sekali.,billing,1
+Penipuan tagihan fiktif masuk ke akun saya,Muncul tagihan transaksi yang tidak pernah saya lakukan mohon segera blokir dan kembalikan dana saya.,billing,1
+Aplikasi selalu crash saat membuka halaman keranjang,Setiap kali menekan ikon keranjang aplikasi langsung keluar sendiri dan tidak bisa digunakan.,technical,1
+Server error 500 muncul saat mengirim formulir,Sudah mengisi data panjang tetapi begitu disimpan halaman langsung menampilkan galat server internal.,technical,1
+Halaman checkout macet dan loading tidak berhenti,Sudah menunggu sepuluh menit di jaringan stabil namun tombol bayar tidak pernah bisa diklik.,technical,1
+Fitur pencarian tidak berfungsi sama sekali,Mengetik nama produk apa pun selalu menampilkan halaman kosong padahal barang tersedia.,technical,1
+Notifikasi pesan penting tidak pernah masuk,Banyak pembaruan status pesanan yang terlewat karena push notification aplikasi mati total.,technical,1
+Upload bukti gambar selalu gagal terus menerus,File foto sudah di bawah satu megabyte namun sistem terus menolak unggahan dengan error tidak jelas.,technical,1
+Website sangat lambat dan sering timeout,Setiap perpindahan menu membutuhkan waktu lama lalu koneksi terputus begitu saja sangat mengganggu.,technical,1
+Bug tampilan berantakan di layar ponsel,Tombol konfirmasi terpotong keluar layar sehingga transaksi tidak dapat dilanjutkan dari HP.,technical,1
+Sinkronisasi data pesanan error dan hilang,Riwayat transaksi bulan ini mendadak lenyap dari dashboard setelah pembaruan aplikasi terbaru.,technical,1
+Gagal export laporan karena file rusak,Dokumen yang diunduh dari halaman riwayat tidak bisa dibuka dan menampilkan pesan korup.,technical,1
+Sistem sering logout sendiri secara tiba tiba,Baru dua menit membuka halaman utama sesi langsung terputus dan harus login ulang berkali kali.,technical,1
+Integrasi pembayaran e-wallet mengalami gangguan berat,Menu pilih metode bayar tidak merespons dan layar menjadi putih kosong saat diklik.,technical,1
+Fitur live chat macet tidak bisa mengirim pesan,Saya butuh bantuan cepat namun kotak pesan tidak merespons dan riwayat chat hilang terus.,technical,1
+API webhook tidak mengirim pembaruan status,Sistem kami tidak menerima callback pesanan sejak kemarin sehingga operasional terganggu parah.,technical,1
+Pembaruan aplikasi membuat performa jadi sangat lamban,Setelah update versi baru aplikasi sering hang dan membuat baterai ponsel cepat panas.,technical,1
+Tombol konfirmasi penerimaan barang tidak bisa ditekan,Sudah dicoba di browser berbeda tetapi tombol tetap mati dan muncul kesalahan skrip.,technical,1
+Peta pelacakan kurir tidak akurat dan error,Lokasi pengiriman tidak pernah termuat dan selalu memunculkan pesan gagal mengambil koordinat.,technical,1
+Video ulasan tidak dapat diputar dan membuat freeze,Membuka halaman produk yang memiliki video langsung membuat browser macet total.,technical,1
+Filter kategori menampilkan hasil yang salah total,Memilih kategori elektronik justru memunculkan produk makanan yang tidak relevan sama sekali.,technical,1
+Kode captcha selalu dianggap salah terus menerus,Sudah memasukkan huruf dengan benar berkali kali tetap ditolak sehingga tidak bisa masuk.,technical,1
+Akun tiba tiba terkunci tanpa pemberitahuan,Saat mencoba masuk muncul pesan akun diblokir permanen padahal saya tidak melanggar aturan apa pun.,account,1
+Kode OTP tidak pernah masuk ke SMS maupun email,Sudah menunggu setengah jam dan mencoba kirim ulang namun kode verifikasi gagal diterima.,account,1
+Akun diretas dan email pemulihan diubah orang lain,Ada aktivitas login mencurigakan dari kota lain dan saya tidak bisa mengakses akun saya lagi.,account,1
+Gagal reset password karena tautan selalu kedaluwarsa,Baru mengklik tautan dari email satu menit setelah dikirim tetapi sistem menolak dan bilang tidak valid.,account,1
+Verifikasi KTP selalu ditolak padahal foto sangat jelas,Sudah lima kali mengunggah identitas resmi dengan pencahayaan terang tetapi tetap gagal verifikasi.,account,1
+Nomor HP tidak bisa diganti karena sistem error,Nomor lama sudah hilang namun menu ubah nomor selalu gagal menyimpan perubahan data.,account,1
+Data profil pelanggan hilang setelah migrasi sistem,Alamat tersimpan dan daftar favorit semuanya kosong tanpa penjelasan yang jelas.,account,1
+Akses dashboard ditolak padahal akun sudah aktif,Setiap membuka menu utama selalu muncul peringatan akses tidak diizinkan sangat menghambat kerja.,account,1
+Login selalu gagal dengan pesan kredensial salah,Password yang dimasukkan sudah benar seratus persen namun sistem tetap menolak masuk.,account,1
+Akun dibatasi sepihak saat saldo masih tersimpan,Saya tidak dapat menarik dana karena akun tiba tiba dibekukan tanpa investigasi terlebih dahulu.,account,1
+Email konfirmasi pendaftaran tidak kunjung datang,Sudah mendaftar sejak kemarin tetapi akun belum bisa diaktifkan karena email verifikasi hilang.,account,1
+Autentikasi dua faktor bermasalah dan mengunci akses,Aplikasi autentikator sudah benar namun kode selalu ditolak sehingga saya terkunci di luar.,account,1
+Privasi data bocor karena muncul pesan spam mencurigakan,Setelah mendaftar di layanan ini nomor saya langsung dihubungi penipu yang tahu nama lengkap saya.,account,1
+Penghapusan perangkat tertaut tidak berfungsi,Saya ingin mengeluarkan perangkat asing dari akun tetapi tombol hapus sesi selalu error.,account,1
+Hak akses anggota tim hilang mendadak,Semua staf tidak dapat memproses pesanan hari ini karena peran akun berubah sendiri.,account,1
+Perubahan kata sandi gagal disimpan oleh server,Setelah mengisi password baru tombol simpan hanya berputar tanpa ada hasil.,account,1
+Nama akun berubah acak dan tidak bisa diperbaiki,Terjadi gangguan sinkronisasi profil yang membuat data identitas di invoice menjadi salah.,account,1
+Akun terkena suspensi salah sasaran sangat merugikan,Toko saya berhenti beroperasi karena sistem mendeteksi pelanggaran palsu tanpa bukti.,account,1
+Gagal menautkan akun bank karena error validasi,Nomor rekening sudah benar namun sistem terus menganggap rekening tidak ditemukan.,account,1
+Sesi login ganda dari perangkat tak dikenal,Saya mendapat peringatan masuk dari perangkat asing mohon segera amankan akun saya sekarang.,account,1
+Paket terlambat seminggu tanpa kejelasan posisi,Status pengiriman tidak bergerak sejak lima hari lalu dan tidak ada pembaruan dari kurir.,delivery,1
+Barang dikirim ke alamat yang salah total,Kurir mengantar paket ke rumah orang lain dan menandai pesanan selesai tanpa tanda tangan saya.,delivery,1
+Paket hilang di gudang transit ekspedisi,Sudah lewat estimasi pengiriman jauh sekali dan pihak ekspedisi mengaku paket tidak ditemukan.,delivery,1
+Pengiriman sangat lambat padahal memilih layanan kilat,Saya membayar ongkir ekspres mahal tetapi paket baru sampai lima hari kemudian sangat mengecewakan.,delivery,1
+Kurir sangat tidak sopan dan melempar paket,Barang dilempar melewati pagar hingga kemasan penyok padahal di label sudah tertulis barang pecah belah.,delivery,1
+Nomor resi tidak valid dan tidak bisa dilacak,Sudah dua hari sejak status dikirim tetapi nomor resi selalu menampilkan data tidak ditemukan.,delivery,1
+Pesanan belum dikirim padahal sudah lewat batas waktu,Penjual tidak kunjung memproses pengiriman dan tidak membalas pesan pertanyaan saya.,delivery,1
+Paket tertukar dengan pesanan pembeli lain,Isi paket yang saya terima bukan barang yang saya pesan melainkan pesanan milik orang lain.,delivery,1
+Kemasan paket robek dan segel keamanan sudah terbuka,Saat diterima kardus dalam keadaan basah dan terbuka seperti pernah dibongkar di perjalanan.,delivery,1
+Kurir menandai gagal kirim padahal saya di rumah,Tidak ada telepon atau ketukan pintu tetapi status di aplikasi tertulis penerima tidak di tempat.,delivery,1
+Barang kurang satu unit di dalam paket kiriman,Saya memesan tiga buah tetapi yang datang hanya dua buah tanpa catatan kekurangan.,delivery,1
+Ongkos kirim tidak dikembalikan saat paket gagal antar,Paket kembali ke pengirim akibat kesalahan kurir namun biaya kirim tetap dipotong dari refund.,delivery,1
+Jadwal penjemputan retur selalu meleset terus,Kurir penjemputan tidak pernah datang sesuai jadwal yang sudah dijanjikan tiga hari berturut turut.,delivery,1
+Paket rusak parah karena tidak pakai pelindung bubble wrap,Kardus hancur dan produk di dalamnya retak karena pengemasan sangat asal asalan.,delivery,1
+Status terkirim palsu padahal barang belum diterima,Sistem otomatis menyelesaikan pesanan padahal tidak ada paket yang sampai ke alamat saya.,delivery,1
+Pengiriman terhenti di kota asal selama empat hari,Tidak ada pergerakan logistik sama sekali dan bantuan CS hanya memberi jawaban template.,delivery,1
+Kurir meminta biaya tambahan ilegal saat pengantaran,Ongkir sudah lunas di aplikasi tetapi kurir memaksa meminta uang tunai lagi di lokasi.,delivery,1
+Alamat pengiriman berubah sendiri di label resi,Alamat di pesanan sudah benar namun yang tercetak di resi keliru sehingga paket nyasar.,delivery,1
+Barang diterima dalam kondisi basah kuyup kena hujan,Kurir tidak melindungi paket saat hujan deras sehingga dokumen dan produk di dalam rusak.,delivery,1
+Estimasi pengiriman meleset jauh dari janji promo,Dijanjikan tiba besok pagi namun sampai sekarang barang masih belum keluar dari gudang.,delivery,1
+Barang datang dalam keadaan cacat dan pecah,Layar perangkat retak parah saat pertama kali dibuka dari kotak sangat mengecewakan.,product_quality,1
+Produk tidak berfungsi dan mati total saat dinyalakan,Sudah diisi daya penuh namun perangkat sama sekali tidak menyala dan berbau hangus.,product_quality,1
+Kualitas barang sangat buruk dan tidak sesuai foto,Bahan kain tipis dan jahitan lepas di banyak bagian jauh berbeda dari deskripsi produk.,product_quality,1
+Barang yang dikirim sudah kedaluwarsa,Tanggal expired pada kemasan sudah lewat dua bulan lalu sangat berbahaya jika dikonsumsi.,product_quality,1
+Produk palsu bukan barang original seperti iklan,Nomor seri tidak terdaftar di situs resmi dan kualitas fisiknya jelas barang tiruan.,product_quality,1
+Warna dan ukuran produk salah tidak sesuai pesanan,Saya memesan ukuran L warna hitam tetapi yang dikirim ukuran S warna merah.,product_quality,1
+Aksesori bawaan hilang tidak lengkap di dalam dus,Kabel charger dan buku garansi tidak ada di dalam kotak saat segel dibuka.,product_quality,1
+Produk cepat rusak baru dipakai dua hari,Komponen langsung patah pada penggunaan normal hari kedua kualitasnya sangat mengecewakan.,product_quality,1
+Bau menyengat dan kemasan bocor merusak isi lain,Botol cairan tidak tertutup rapat sehingga tumpah membasahi seluruh isi paket.,product_quality,1
+Perangkat mengalami overheat parah saat digunakan,Baru dinyalakan lima menit suhu mesin langsung sangat panas dan mati mendadak.,product_quality,1
+Baterai produk bocor dan cepat habis dalam menit,Daya tahan baterai tidak sampai sepuluh menit padahal spesifikasi menjanjikan delapan jam.,product_quality,1
+Suara speaker pecah dan berisik sejak awal,Kualitas audio sangat buruk penuh dengungan keras sehingga tidak layak pakai.,product_quality,1
+Klaim garansi produk rusak dipersulit tanpa alasan,Sudah melampirkan kartu garansi resmi namun pengajuan penggantian unit terus ditolak.,product_quality,1
+Bahan produk berkarat dan kotor saat diterima,Sepertinya dikirimkan barang bekas pakai karena banyak goresan dalam dan noda karat.,product_quality,1
+Fitur utama yang diiklankan tidak ada pada produk,Fungsi konektivitas nirkabel ternyata tidak tersedia padahal tertulis jelas di halaman penjualan.,product_quality,1
+Produk elektronik menyetrum ringan saat disentuh,Adaptor daya tidak aman dan menimbulkan sengatan listrik sangat membahayakan pengguna.,product_quality,1
+Jahitan tas sobek besar pada bagian tali utama,Baru sekali membawa barang ringan tali langsung putus kualitas bahan sangat rendah.,product_quality,1
+Layar monitor memiliki banyak dead pixel mencolok,Terdapat garis vertikal merah dan bintik hitam permanen sejak pertama kali dinyalakan.,product_quality,1
+Pengajuan retur barang cacat selalu dipersulit,Sudah kirim video unboxing lengkap tetapi komplain ditolak secara sepihak sangat kecewa.,product_quality,1
+Produk tidak steril dan segel pabrik sudah rusak,Kemasan obat dalam kondisi terbuka dan penyok sehingga tidak berani digunakan.,product_quality,1
+Pelayanan customer service sangat lambat dan tidak membantu,Sudah menunggu tiga hari tetapi balasan hanya salin tempel tanpa menyelesaikan masalah saya.,general,1
+CS menutup tiket sepihak padahal masalah belum selesai,Keluhan saya masih terjadi namun status tiket langsung diubah selesai tanpa konfirmasi.,general,1
+Informasi promo menyesatkan dan merugikan pelanggan,Syarat tersembunyi tidak dijelaskan di awal sehingga pelanggan merasa tertipu.,general,1
+Sangat kecewa dengan layanan perusahaan ini,Pengalaman terburuk selama berbelanja online semua proses lambat dan penuh masalah.,general,1
+Nomor hotline tidak pernah bisa dihubungi sama sekali,Telepon selalu terputus otomatis setelah memotong pulsa tanpa pernah tersambung ke agen.,general,1
+Respon agen kasar dan tidak profesional saat melayani,Saya bertanya baik baik namun mendapat balasan bernada tinggi dan menyalahkan pelanggan.,general,1
+Tidak ada tindak lanjut atas laporan minggu lalu,Janji eskalasi dalam dua puluh empat jam ternyata kosong dan tidak ada kabar sampai sekarang.,general,1
+Proses komplain terlalu berbelit belit dan membuang waktu,Diminta mengirim ulang data yang sama berkali kali ke tim berbeda tanpa solusi nyata.,general,1
+Layanan sangat buruk tidak akan merekomendasikan lagi,Dari pembayaran hingga pengiriman semuanya bermasalah dan tidak ada tanggung jawab.,general,1
+Janji kompensasi keterlambatan tidak pernah ditepati,CS menjanjikan voucher pengganti atas kesalahan sistem tetapi tidak pernah dikirim.,general,1
+Antrean bantuan terlalu lama dan tidak ada kejelasan,Tiket saya dibiarkan menggantung berhari hari tanpa satu pun petugas yang menangani.,general,1
+Kebijakan pengembalian sangat tidak adil bagi konsumen,Kesalahan murni dari pihak penjual tetapi pembeli dibebankan biaya pengiriman balik.,general,1
+Email keluhan resmi tidak pernah mendapat tanggapan,Sudah mengirim surat keluhan lengkap namun diabaikan sepenuhnya oleh tim layanan.,general,1
+Sangat frustrasi karena masalah berulang setiap bulan,Kendala yang sama terus muncul lagi dan lagi tanpa perbaikan permanen dari tim teknis.,general,1
+Aplikasi dan layanan semakin menurun kualitasnya,Dulu sangat bagus tetapi sekarang penuh error lambat dan respons bantuan sangat mengecewakan.,general,1
+Pembatalan pesanan sepihak tanpa alasan yang jelas,Pesanan saya dibatalkan begitu saja padahal stok masih tertera banyak di halaman toko.,general,1
+Data riwayat percakapan bantuan terhapus sepihak,Saya tidak bisa melihat bukti janji CS sebelumnya karena log obrolan hilang mendadak.,general,1
+Penanganan keluhan darurat sangat tidak sigap,Masalah keuangan mendesak diperlakukan lambat tanpa prioritas sehingga merugikan saya.,general,1
+Sangat menyesal berlangganan layanan premium di sini,Tidak ada perbedaan kecepatan layanan dibanding akun biasa benar benar buang uang.,general,1
+Pengalaman transaksi buruk dan penuh kekecewaan,Tidak ada satu pun tim yang mau bertanggung jawab atas kerugian yang saya alami.,general,1
+Pembayaran berjalan lancar dan konfirmasi sangat cepat,Terima kasih transaksi virtual account langsung terverifikasi dalam hitungan detik.,billing,0
+Tanya cara mengunduh bukti pembayaran bulanan,Halo tim saya ingin mengetahui menu untuk mengunduh kwitansi resmi bulan ini terima kasih.,billing,0
+Invoice sudah diterima lengkap dan nominal sesuai,Semua rincian tagihan sangat jelas rapi dan akurat sesuai paket yang saya pilih.,billing,0
+Informasi metode pembayaran cicilan nol persen,Apakah tersedia pilihan pembayaran cicilan menggunakan kartu kredit bank lokal untuk paket tahunan.,billing,0
+Cashback promo langsung masuk ke saldo akun,Senang sekali bonus transaksi langsung cair otomatis setelah pesanan selesai.,billing,0
+Proses refund cepat dan transparan terima kasih,Dana pembatalan pesanan sudah kembali ke rekening saya hanya dalam waktu satu hari kerja.,billing,0
+Permintaan pembaruan NPWP pada faktur perusahaan,Mohon informasi prosedur memperbarui data NPWP perusahaan untuk penerbitan faktur bulan depan.,billing,0
+Metode bayar QRIS sangat praktis dan mudah dipakai,Checkout sekarang jauh lebih cepat tinggal pindai kode QR dan langsung lunas.,billing,0
+Pertanyaan jadwal jatuh tempo tagihan bulanan,Saya ingin memastikan tanggal jatuh tempo tagihan rutin akun bisnis saya setiap bulannya.,billing,0
+Riwayat transaksi tercatat rapi dan mudah dicari,Tampilan mutasi pembayaran di dashboard sangat informatif dan membantu pembukuan saya.,billing,0
+Konfirmasi pelunasan tagihan tahunan sudah berhasil,Terima kasih banyak layanan perpanjangan paket tahunan langsung aktif tanpa kendala.,billing,0
+Tanya apakah bisa bayar menggunakan transfer antar bank,Apakah nomor virtual account mendukung transfer dari bank syariah atau hanya bank konvensional.,billing,0
+Potongan diskon member aktif otomatis saat checkout,Harganya transparan dan voucher potongan langsung terpasang tanpa perlu repot.,billing,0
+Terima kasih bantuan penyesuaian tagihan sangat cepat,Tim finance sangat sigap membantu memperbaiki data alamat penagihan di invoice saya.,billing,0
+Informasi batas maksimal transaksi harian dompet,Berapa nominal maksimal pengisian saldo harian untuk akun terverifikasi standar.,billing,0
+Sistem billing otomatis sangat memudahkan bisnis kami,Tagihan bulanan dikirim tepat waktu ke email keuangan dengan format PDF yang rapi.,billing,0
+Tanya syarat pengajuan faktur pajak untuk instansi,Dokumen apa saja yang perlu dilampirkan agar instansi kami bisa menerima faktur pajak resmi.,billing,0
+Pembayaran pakai dompet digital berhasil mulus,Tidak ada hambatan sama sekali saat checkout dan notifikasi struk langsung muncul.,billing,0
+Rincian biaya admin ditampilkan jelas sebelum bayar,Saya menghargai keterbukaan rincian biaya sebelum konfirmasi pembayaran dilakukan.,billing,0
+Pertanyaan cara menambah kartu pembayaran cadangan,Di menu mana saya dapat menambahkan metode pembayaran kedua untuk berjaga jaga.,billing,0
+Aplikasi berjalan sangat lancar dan responsif,Performa versi terbaru sangat cepat ringan dan nyaman digunakan setiap hari.,technical,0
+Tampilan antarmuka baru sangat bersih dan mudah dipahami,Navigasi menu sekarang lebih intuitif sehingga mudah menemukan fitur yang dibutuhkan.,technical,0
+Fitur pencarian produk kini jauh lebih akurat,Hasil pencarian langsung muncul cepat sesuai kata kunci yang saya ketikkan.,technical,0
+Tanya dukungan browser terbaik untuk dashboard web,Apakah fitur ekspor laporan optimal dijalankan di Chrome dan Firefox versi terbaru.,technical,0
+Pembaruan sistem membawa banyak peningkatan stabilitas,Sudah seminggu memakai versi baru dan semua berjalan mulus tanpa gangguan sama sekali.,technical,0
+Notifikasi status pesanan masuk tepat waktu,Pemberitahuan real time sangat membantu saya memantau perkembangan setiap pesanan.,technical,0
+Dokumentasi integrasi API sangat lengkap dan jelas,Tim developer kami berhasil mengintegrasikan webhook dengan mudah berkat panduan yang rapi.,technical,0
+Kecepatan muat halaman di ponsel sangat memuaskan,Website terbuka cepat meski menggunakan jaringan seluler biasa tampilannya juga rapi.,technical,0
+Tanya cara mengaktifkan mode gelap pada aplikasi,Apakah tersedia pengaturan tema gelap untuk kenyamanan mata saat bekerja malam hari.,technical,0
+Fitur ekspor CSV bekerja sempurna dan rapi,File laporan terunduh cepat dan kolom data langsung terbaca rapi di spreadsheet.,technical,0
+Saran penambahan filter berdasarkan rentang tanggal,Secara umum aplikasi sudah sangat bagus akan lebih mantap jika ada filter kalender kustom.,technical,0
+Proses unggah gambar berjalan cepat dan lancar,Foto lampiran langsung terunggah dalam sekejap tanpa kendala apa pun.,technical,0
+Dashboard analitik tampil informatif dan modern,Grafik ringkasan mudah dibaca baik di layar desktop maupun tablet.,technical,0
+Pertanyaan kompatibilitas aplikasi di Android versi lama,Apakah aplikasi masih mendukung perangkat dengan sistem operasi Android sebelas.,technical,0
+Keamanan sesi login terasa sangat terjaga,Fitur pengingat perangkat aktif membuat saya tenang saat mengakses akun dari kantor.,technical,0
+Pembaruan fitur otomatis tidak mengganggu pekerjaan,Sistem tetap stabil dan cepat bahkan saat jam sibuk transaksi harian.,technical,0
+Tanya shortcut keyboard yang tersedia di web,Apakah ada pintasan papan ketik untuk mempercepat pencarian tiket di halaman antrean.,technical,0
+Kinerja server sangat prima sepanjang bulan ini,Uptime sangat baik dan waktu respon halaman terasa instan setiap kali dibuka.,technical,0
+Fitur simpan draf otomatis sangat membantu,Tulisan tidak hilang meski sempat berpindah tab browser inovasi yang bagus.,technical,0
+Ulasan positif untuk stabilitas sistem pembayaran online,Integrasi pembayaran berjalan mulus setiap kali pelanggan melakukan checkout.,technical,0
+Proses pendaftaran akun sangat mudah dan cepat,Hanya butuh dua menit untuk membuat akun baru dan langsung bisa digunakan.,account,0
+Verifikasi identitas selesai dalam waktu singkat,Pengajuan verifikasi KTP disetujui kurang dari satu jam sangat efisien.,account,0
+Tanya cara mengubah alamat email utama akun,Halo saya berencana mengganti email kantor bagaimana langkah aman mengubah email akun.,account,0
+Fitur autentikasi dua faktor mudah diaktifkan,Panduan keamanan akun sangat jelas dan proses aktivasi 2FA berjalan mulus.,account,0
+Pengaturan profil dan alamat tersimpan dengan rapi,Menambah beberapa alamat pengiriman sangat praktis dan mudah dipilih saat pesan.,account,0
+Pertanyaan cara menambah pengguna admin tambahan,Apakah akun paket bisnis bisa memiliki lebih dari dua pengelola dengan hak akses berbeda.,account,0
+Kode OTP terkirim instan ke nomor ponsel saya,Verifikasi masuk sangat cepat tidak perlu menunggu lama terima kasih.,account,0
+Terima kasih bantuan pemulihan akses akun sangat ramah,Tim CS membantu verifikasi data dengan cepat sehingga akun saya kembali aktif.,account,0
+Tanya syarat peningkatan akun ke level bisnis,Fitur tambahan apa saja yang didapat jika saya meningkatkan akun personal ke bisnis.,account,0
+Ganti kata sandi berjalan mulus dengan notifikasi email,Sangat menyukai adanya pemberitahuan keamanan setiap kali password diperbarui.,account,0
+Informasi cara menonaktifkan notifikasi promosi email,Saya tetap ingin menerima info pesanan tetapi ingin mematikan newsletter promosi.,account,0
+Riwayat aktivitas login sangat membantu keamanan,Saya bisa memantau perangkat mana saja yang sedang terhubung ke akun dengan mudah.,account,0
+Tanya batas maksimal alamat tersimpan di profil,Berapa banyak alamat pengiriman yang dapat disimpan dalam satu akun pelanggan.,account,0
+Sinkronisasi profil antar web dan aplikasi akurat,Perubahan nomor telepon di web langsung terbaca di aplikasi ponsel seketika.,account,0
+Panduan keamanan kata sandi sangat edukatif,Indikator kekuatan sandi membantu saya membuat password yang lebih aman.,account,0
+Tanya cara menghubungkan akun dengan Google login,Apakah akun yang sudah terdaftar dengan email bisa ditautkan ke login Google.,account,0
+Proses verifikasi nomor baru berhasil tanpa kendala,Penggantian nomor telepon berjalan lancar dan cepat terima kasih tim.,account,0
+Pengelolaan peran anggota tim di dashboard sangat jelas,Pembagian tugas antara admin dan agen berjalan rapi berkat pengaturan role.,account,0
+Konfirmasi pembaruan data perusahaan sudah tersimpan,Profil toko sudah terbarui dengan benar dan langsung tampil di halaman invoice.,account,0
+Tanya ketentuan masa aktif sesi login di browser,Berapa lama sesi tetap aktif sebelum sistem meminta login ulang secara otomatis.,account,0
+Pengiriman super cepat barang sampai lebih awal,Paket tiba sehari lebih cepat dari estimasi dan kondisi kemasan sangat rapi.,delivery,0
+Kemasan sangat aman menggunakan bubble wrap tebal,Produk terlindungi dengan baik sehingga sampai di tangan saya dalam kondisi sempurna.,delivery,0
+Kurir sangat ramah sopan dan konfirmasi sebelum tiba,Pengantaran berjalan lancar kurir menghubungi terlebih dahulu agar paket diterima langsung.,delivery,0
+Pelacakan resi sangat akurat dan selalu terbarui,Setiap perpindahan gudang langsung muncul di halaman pelacakan secara jelas.,delivery,0
+Tanya estimasi waktu pengiriman ke luar pulau,Kira kira berapa hari estimasi pengiriman reguler menuju wilayah Makassar.,delivery,0
+Paket diterima lengkap sesuai jumlah yang dipesan,Semua item lengkap tidak ada yang kurang dan segel masih utuh rapi.,delivery,0
+Layanan pengiriman instan tiba kurang dari dua jam,Sangat terbantu dengan pengiriman cepat saat membutuhkan barang secara mendesak.,delivery,0
+Informasi jadwal operasional pengiriman di akhir pekan,Apakah pengiriman tetap diproses dan dikirimkan pada hari Sabtu dan Minggu.,delivery,0
+Ongkos kirim sangat terjangkau dengan promo gratis ongkir,Belanja jadi lebih hemat dan pengiriman tetap tepat waktu seperti biasa.,delivery,0
+Kurir mengantar tepat waktu sesuai slot pilihan,Fitur pemilihan jam antar sangat membantu bagi yang bekerja di kantor.,delivery,0
+Tanya apakah tersedia opsi ambil sendiri di gerai,Apakah pesanan online bisa langsung diambil di cabang terdekat tanpa menunggu kurir.,delivery,0
+Kemasan ramah lingkungan rapi dan bersih,Suka sekali kardus pengiriman kokoh bersih dan mudah didaur ulang.,delivery,0
+Nomor resi langsung aktif beberapa jam setelah bayar,Proses pengemasan penjual sangat cepat dan langsung diserahkan ke ekspedisi.,delivery,0
+Pengiriman barang pecah belah sampai dengan selamat,Terima kasih sudah menambahkan kayu pelindung sehingga kaca tiba tanpa goresan sedikit pun.,delivery,0
+Tanya perubahan alamat sebelum paket dikirim,Pesanan baru saja dibayar apakah masih memungkinkan mengubah titik alamat pengiriman.,delivery,0
+Pengiriman rutin bulanan selalu tepat jadwal,Sudah enam kali berlangganan dan setiap paket selalu datang tepat tanggal yang dijanjikan.,delivery,0
+Notifikasi kurir menuju lokasi sangat akurat,Saya bisa langsung bersiap menerima paket begitu notifikasi masuk ke ponsel.,delivery,0
+Pengemasan pesanan banyak sangat terorganisir,Semua barang dipisahkan dengan rapi di dalam kotak sehingga mudah dicek saat tiba.,delivery,0
+Informasi jangkauan layanan kurir berpendingin,Apakah layanan kirim berpendingin sudah menjangkau area Bandung dan sekitarnya.,delivery,0
+Terima kasih pengiriman lancar tanpa hambatan,Paket diterima utuh oleh keluarga di rumah dalam kondisi sangat baik.,delivery,0
+Kualitas produk sangat bagus melebihi ekspektasi,Bahannya kokoh jahitan rapi dan berfungsi sempurna sejak pertama kali dicoba.,product_quality,0
+Barang seratus persen original dan bergaransi resmi,Nomor seri terverifikasi di situs pabrikan dan kartu garansi lengkap di dalam dus.,product_quality,0
+Produk sesuai foto dan deskripsi di halaman toko,Warna ukuran dan spesifikasi semuanya cocok tidak ada perbedaan sama sekali.,product_quality,0
+Performa perangkat sangat mantap dan hemat daya,Sudah dipakai bekerja seharian penuh baterai tetap awet dan suhu mesin dingin.,product_quality,0
+Sangat puas dengan kualitas bahan yang premium,Terasa nyaman dipakai dan terlihat elegan pasti akan membeli lagi di sini.,product_quality,0
+Aksesori bawaan lengkap dan terbungkus rapi,Semua kabel adaptor dan buku panduan tersedia utuh dalam kondisi baru bersegel.,product_quality,0
+Tanya spesifikasi dimensi detail produk ini,Mohon informasi panjang lebar dan berat bersih produk untuk keperluan penempatan di rak.,product_quality,0
+Kualitas suara jernih dan bass sangat seimbang,Dipakai rapat online maupun mendengarkan musik hasilnya memuaskan sekali.,product_quality,0
+Masa kedaluwarsa produk masih sangat panjang,Semua kemasan makanan segar dan tanggal expired masih lebih dari satu tahun lagi.,product_quality,0
+Produk mudah dirakit berkat panduan bergambar jelas,Dalam lima belas menit sudah terpasang sempurna dan sangat kokoh digunakan.,product_quality,0
+Tanya ketersediaan varian warna lain bulan ini,Apakah varian warna biru navy akan segera tersedia kembali dalam waktu dekat.,product_quality,0
+Desain produk ergonomis dan nyaman untuk kerja lama,Sangat membantu mengurangi pegal saat mengetik seharian di depan komputer.,product_quality,0
+Hasil cetakan sangat tajam dan warna akurat,Perangkat bekerja konsisten dan sangat memuaskan untuk kebutuhan kantor kami.,product_quality,0
+Tanya cara perawatan agar produk tetap awet,Apakah ada cairan pembersih khusus yang disarankan untuk permukaan bahan kulit ini.,product_quality,0
+Kualitas kemasan pabrik sangat terjaga dan higienis,Segel utuh bersih dan aman digunakan untuk kebutuhan keluarga sehari hari.,product_quality,0
+Layar sangat jernih tajam dan nyaman di mata,Tidak ada cacat piksel sama sekali reproduksi warnanya luar biasa bagus.,product_quality,0
+Produk bekerja senyap tanpa suara bising berlebihan,Sangat cocok diletakkan di ruang tidur karena mesinnya halus sekali.,product_quality,0
+Tanya masa berlaku garansi resmi dan pusat servis,Berapa tahun garansi yang diberikan dan apakah ada pusat servis resmi di Surabaya.,product_quality,0
+Harga sepadan dengan kualitas unggulan yang diberikan,Nilai terbaik di kelasnya kokoh awet dan tampilannya sangat profesional.,product_quality,0
+Sangat merekomendasikan produk ini kepada teman,Sudah pemakaian rutin sebulan penuh dan performanya tetap seperti baru.,product_quality,0
+Pelayanan customer service sangat ramah dan cepat tanggap,Terima kasih agen membantu menjawab pertanyaan saya dengan jelas dan sopan.,general,0
+Pengalaman belanja yang sangat menyenangkan,Mulai dari pemesanan pembayaran hingga barang diterima semuanya mulus tanpa kendala.,general,0
+Terima kasih atas respon cepat tim layanan pelanggan,Pertanyaan saya langsung terjawab lengkap kurang dari lima menit sangat memuaskan.,general,0
+Informasi jam operasional layanan bantuan pelanggan,Halo saya ingin mengetahui jam layanan aktif untuk tim dukungan pelanggan di hari libur.,general,0
+Sangat puas menjadi pelanggan setia selama ini,Kualitas layanan selalu terjaga konsisten dan sangat profesional setiap kali bertransaksi.,general,0
+Tanya program loyalitas poin dan cara penukarannya,Bagaimana ketentuan pengumpulan poin member dan katalog hadiah apa saja yang tersedia.,general,0
+Apresiasi untuk tim yang membantu pesanan korporat kami,Koordinasi sangat rapi komunikatif dan semua kebutuhan kantor terpenuhi tepat waktu.,general,0
+Informasi lokasi kantor cabang layanan pelanggan,Apakah ada gerai layanan tatap muka yang bisa dikunjungi di area Jakarta Selatan.,general,0
+Proses konsultasi produk sangat informatif dan objektif,Petugas menjelaskan kelebihan masing masing tipe sehingga saya mudah memilih.,general,0
+Terima kasih banyak atas pelayanan yang luar biasa,Saya pasti akan kembali berbelanja dan merekomendasikan layanan ini ke rekan kerja.,general,0
+Tanya syarat kerja sama menjadi mitra resmi,Ke alamat email mana kami dapat mengirimkan proposal kemitraan distributor daerah.,general,0
+Respon email dukungan sangat rapi dan solutif,Setiap langkah panduan dijelaskan terstruktur sehingga langsung mudah saya ikuti.,general,0
+Saran penambahan artikel panduan di pusat bantuan,Pusat bantuan sudah sangat bagus akan semakin membantu jika ditambah video tutorial singkat.,general,0
+Layanan purna jual sangat profesional dan terpercaya,Tim selalu menindaklanjuti dengan sopan sampai memastikan semuanya berjalan lancar.,general,0
+Informasi ketersediaan layanan paket bundling kantor,Apakah tersedia penawaran harga khusus untuk pembelian dalam jumlah besar sekaligus.,general,0
+Terima kasih promo ulang tahun member sangat menarik,Hadiah voucher pelanggan setia sudah berhasil saya gunakan dengan lancar.,general,0
+Komunikasi tim CS sangat jelas dan menenangkan,Semua pertanyaan terkait pesanan dijawab transparan dan ramah terima kasih banyak.,general,0
+Tanya cara berlangganan informasi rilis produk baru,Di mana saya bisa mendaftarkan email untuk mendapatkan info peluncuran produk terbaru.,general,0
+Pelayanan konsisten memuaskan dari awal hingga akhir,Sangat senang bertransaksi di sini prosesnya cepat aman dan terpercaya.,general,0
+Terima kasih sudah menjaga kualitas layanan dengan baik,Semoga terus berkembang dan mempertahankan standar pelayanan yang tinggi ini.,general,0
